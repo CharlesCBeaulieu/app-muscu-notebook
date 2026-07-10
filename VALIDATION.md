@@ -17,6 +17,28 @@ npx expo install --check
 - Dépendances Expo : à jour selon la carte locale SDK 54.
 - APK release local : généré avec Gradle.
 - APK installé et lancé sur l’émulateur Android `emulator-5554`.
+- Premier lancement propre testé après `pm clear`.
+- Onboarding validé jusqu’au menu principal.
+- Aucun `FATAL EXCEPTION`, `NoSuchMethodError` ou crash React Native dans `logcat`.
+
+## Correctif crash Android
+
+Le crash de la release `0.1.0` venait d’une résolution npm incompatible :
+
+- `@expo/vector-icons@15.1.1`
+- `expo-font@57.0.0`
+- `expo-modules-core@3.0.30`
+
+Le runtime Android lançait :
+
+```text
+java.lang.NoSuchMethodError: No static method getDirectConverter(...)
+```
+
+Correction appliquée dans `0.1.1` :
+
+- `@expo/vector-icons@15.0.3`
+- `expo-font@14.0.12`
 
 ## Couverture actuelle
 
@@ -39,11 +61,11 @@ npx expo install --check
 APK généré localement :
 
 ```text
-release/lightweight-baby-v0.1.0.apk
+release/lightweight-baby-v0.1.1.apk
 ```
 
 SHA-256 :
 
 ```text
-16c05d7b5f8f6fff9a490b890ee2ce5f4c40c1a84abb9492e3b5c02b0f67d5b0
+ea8b7abb5240912b3371399622c101f0fdd39808ab845cd5b0ec1084e5b63a64
 ```

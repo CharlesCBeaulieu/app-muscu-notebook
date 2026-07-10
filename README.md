@@ -27,7 +27,7 @@ Le nom est un clin d’œil au fameux “light weight baby” de Ronnie Coleman,
 ## Installation Android depuis une release GitHub
 
 1. Va dans l’onglet **Releases** du repo GitHub.
-2. Télécharge le fichier `.apk` de la dernière release, par exemple `lightweight-baby-v0.1.0.apk`.
+2. Télécharge le fichier `.apk` de la dernière release, par exemple `lightweight-baby-v0.1.1.apk`.
 3. Sur ton téléphone Android, ouvre le fichier téléchargé.
 4. Si Android bloque l’installation, autorise l’installation depuis cette source.
    - Le réglage ressemble souvent à **Installer des apps inconnues**.
