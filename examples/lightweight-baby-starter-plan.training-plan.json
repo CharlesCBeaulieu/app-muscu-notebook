@@ -1,0 +1,70 @@
+{
+  "format": "training-notebook-plan",
+  "version": 1,
+  "exportedAt": "2026-07-10T00:00:00.000Z",
+  "plan": {
+    "name": "Lightweight Baby Starter",
+    "days": [
+      {
+        "name": "Push",
+        "exercises": [
+          {
+            "name": "Bench press",
+            "sets": 4,
+            "targetReps": 8
+          },
+          {
+            "name": "Incline dumbbell press",
+            "sets": 3,
+            "targetReps": 10
+          },
+          {
+            "name": "Triceps pushdown",
+            "sets": 3,
+            "targetReps": 12
+          }
+        ]
+      },
+      {
+        "name": "Pull",
+        "exercises": [
+          {
+            "name": "Lat pulldown",
+            "sets": 4,
+            "targetReps": 10
+          },
+          {
+            "name": "Seated cable row",
+            "sets": 3,
+            "targetReps": 10
+          },
+          {
+            "name": "Dumbbell curl",
+            "sets": 3,
+            "targetReps": 12
+          }
+        ]
+      },
+      {
+        "name": "Legs",
+        "exercises": [
+          {
+            "name": "Squat",
+            "sets": 4,
+            "targetReps": 6
+          },
+          {
+            "name": "Romanian deadlift",
+            "sets": 3,
+            "targetReps": 8
+          },
+          {
+            "name": "Leg press",
+            "sets": 3,
+            "targetReps": 12
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+appId: com.charlescbeaulieu.lightweightbaby
+---
+- launchApp:
+    clearState: true
+- tapOn: "Commencer"
+- tapOn: "Concevoir un entraînement"
+- tapOn: "Nouvel entraînement"
+- tapOn: "Enregistrer le plan"
+- tapOn: "Modifier"
+- tapOn: "Exercices"
+- tapOn: "Bench press"
+- inputText: "Bench press"
+- tapOn: "Séries"
+- eraseText
+- inputText: "3"
+- tapOn: "Répétitions cibles"
+- eraseText
+- inputText: "8"
+- tapOn: "Ajouter"
+- back
+- back
+- back
+- tapOn: "Suivre un entraînement"
+- tapOn: "Hypertrophie"
+- tapOn: "Push"
+- tapOn: "Démarrer la séance"
+- tapOn: "Charge série 1"
+- inputText: "185"
+- tapOn: "Répétitions série 1"
+- inputText: "8"
+- tapOn: "Compléter série 1"
+- tapOn: "Terminer la séance"

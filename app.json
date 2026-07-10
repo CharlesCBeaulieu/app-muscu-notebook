@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Lightweight Baby",
+    "slug": "lightweight-baby",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "lightweightbaby",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/images/protein-shaker-logo.png",
+    "splash": {
+      "image": "./assets/images/protein-shaker-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF8FA"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.charlescbeaulieu.lightweightbaby"
+    },
+    "android": {
+      "package": "com.charlescbeaulieu.lightweightbaby",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/protein-shaker-logo.png",
+        "backgroundColor": "#FFF8FA"
+      }
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
